@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.env
+*-results/
+
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+!.env.example
+models/
+*.gguf
+*.gguf.part
