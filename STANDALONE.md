@@ -1,6 +1,6 @@
 # Standalone repository
 
-Intended destination: https://github.com/veermshah/statebench-harness
+Repository: https://github.com/veermshah/statebench-harness
 
 This checkout contains the completed statebench-harness project and its measured evidence. Start with [README.md](README.md). Model weights and secrets are not included.
 

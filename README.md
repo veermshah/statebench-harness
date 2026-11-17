@@ -1,5 +1,9 @@
 # StateBench-style state-tracking harness
 
+**Hosted demo:** https://veermshah.github.io/statebench-harness/
+
+The hosted site is published from the account’s existing GitHub Pages deployment. It displays recorded model measurements; run the CLI for new experiments. The `docs/` folder can also be published from this standalone repository or a fork.
+
 A runnable synthetic assignment-chain benchmark with exact reference semantics,
 Ollama/OpenAI-compatible model adapters, JSON scratchpad and chunked state tools,
 per-example evidence, tables and PNG failure curves. Runs without a GPU.
