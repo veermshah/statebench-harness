@@ -12,3 +12,6 @@ __pycache__/
 models/
 *.gguf
 *.gguf.part
+
+.pages-preview*.png
+.pages-smoke-*/
